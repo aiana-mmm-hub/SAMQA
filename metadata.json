@@ -1,0 +1,5 @@
+{
+  "name": "Check-in Audit App",
+  "description": "Last updated: March 5, 2026\nAn AI-powered QA tool designed to evaluate Account Manager check-in meetings with Clients and VAs, detect early warning signs of churn, and generate actionable coaching feedback.",
+  "requestFramePermissions": []
+}
